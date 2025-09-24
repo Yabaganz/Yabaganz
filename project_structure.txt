@@ -1,0 +1,23 @@
+student-report-system/
+├── app.py                  # Main Streamlit application (auto-triggers ML training)
+├── analysis.py             # Performance stats and visualizations
+├── main.py                 # ML pipeline orchestrator (auto-run after upload)
+├── modules/                # ML & reporting modules
+│   ├── __init__.py         # Package initializer
+│   ├── training.py         # Model training with preprocessing
+│   └── reporting.py        # SHAP + teacher reports
+├── services/               # Business logic services
+│   ├── __init__.py         # Package initializer
+│   ├── certificate.py      # PDF generation with templates
+│   ├── emailer.py          # Email sending with retry logic
+│   ├── logger.py           # Structured logging system
+│   └── file_manager.py     # Directory and asset management
+├── utils/                  # Utilities
+│   └── pdf_viewer.py       # Inline PDF display
+├── requirements.txt        # Python dependencies
+├── README.md               # You are here!
+├── data/                   # Input datasets and logs
+├── artifacts/              # Trained ML models
+├── reports/                # Teacher insights reports
+├── certificates/           # Auto-generated PDF certificates
+└── assets/                 # Custom branding: logos, signature, seal
